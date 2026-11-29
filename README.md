@@ -9,7 +9,7 @@ Open to AI engineering roles and contracts.
 - **How I run agent work.** One orchestrator session holds the plan. Each worker gets one task. A separate review step checks every diff before a pull request opens. I decide what ships and I review the PRs.
 - **[claude-skills](https://github.com/BrianAllenGit/claude-skills).** Five Claude Code skills that take an idea to a spec, a plan and reviewed code: `spec-then-plan`, `execute-plan`, `realize-idea`, `future` and `infodump`. Adapted in part from [obra/superpowers](https://github.com/obra/superpowers) (MIT).
 
-## Free tools I built
+## Free tools
 
 Free, in Spanish and English, with no cookies, no ads and no accounts. They summarize official sources and say when the facts were checked. Not legal advice. All of them are listed at the [hub](https://brianallengit.github.io/).
 

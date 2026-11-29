@@ -1,13 +1,12 @@
 # Brian Allen
 
-AI engineer in Phoenix, Arizona. I build agent pipelines that ship reviewed code. 8+ years of fullstack work in Rails, TypeScript and Python.
+AI engineer in Phoenix, Arizona. I build agent pipelines that ship reviewed code. More than a decade of fullstack work in Rails, TypeScript and Python.
 
 Open to AI engineering roles and contracts.
 
 ## AI work
 
 - **How I run agent work.** One orchestrator session holds the plan. Each worker gets one task. A separate review step checks every diff before a pull request opens. I decide what ships and I review the PRs.
-- **A review catch, 2026-11-27.** An agent fixed a username lookup bug and every test passed. The review step saw the fix would have broken matching for names with underscores. It went back before any PR opened, and the shipped fix has tests for that case. I then changed my review rule: every bug-fix PR is checked for what the old behavior did on purpose.
 - **[claude-skills](https://github.com/BrianAllenGit/claude-skills).** Five Claude Code skills that take an idea to a spec, a plan and reviewed code: `spec-then-plan`, `execute-plan`, `realize-idea`, `future` and `infodump`. Adapted in part from [obra/superpowers](https://github.com/obra/superpowers) (MIT).
 
 ## Free tools I built

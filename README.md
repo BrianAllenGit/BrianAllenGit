@@ -26,3 +26,4 @@ Free, in Spanish and English, with no cookies, no ads and no accounts. They summ
 ## Also
 
 - [nix-config](https://github.com/BrianAllenGit/nix-config): my Nix setup for macOS and Linux.
+- [agentic-memory](https://github.com/BrianAllenGit/agentic-memory): my agentic long-term memory pattern.

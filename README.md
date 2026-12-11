@@ -26,6 +26,7 @@ Free, in Spanish and English, with no cookies, no ads and no accounts. They summ
 - [Es real esta llamada](https://camino.earth/es-real-esta-llamada-az/): spot fake addiction helplines and bail scam calls.
 - [Me deben mi sueldo](https://camino.earth/me-deben-mi-sueldo-az/): what to gather and where to file when an employer did not pay you, with the Arizona statute quoted.
 - [Naloxona gratis](https://camino.earth/naloxona-gratis-az/): where to get free or no-prescription naloxone (Narcan) in Arizona, with the official sources quoted.
+- [Crisis en español](https://camino.earth/crisis-en-espanol-az/): one screen with 988, the Arizona statewide line and the Maricopa County line for a mental health crisis, with the official sources quoted.
 
 ## Also
 
